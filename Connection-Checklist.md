@@ -2,6 +2,8 @@ OnlineHackathon.com events are very interactive and participatory.  Whether you 
 
 # Google Hangouts:
 
+Google Hangout and Hangout OnAir are important connection services for participation in OnlineHackathon.com event.  To prepare, please check that you have the Google Hangout plugin installed and configured well for your machine(s).  
+
 ## Install Google Hangout Plugin
 
 Be sure the Hangouts plugin is installed each device you will or may use to participate in this event.  The plugin is easy to install on any desktop, laptop, phone, tablet, etc by following the steps described here: 
