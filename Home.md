@@ -26,7 +26,7 @@ Be sure the Hangouts plugin is installed each device you will or may use to part
 
 Install the Hangout Plugin Here: https://support.google.com/chat/answer/161993?&ref_topic=24673
 
-#3# Verify Hangout Settings
+### Verify Hangout Settings
 
 Before the event starts, verify your device settings with Hangout.  Basic connectivity issues with your mic, video camera and even to the Internet can be identified and addressed before the event starts. Confirming or fixing configurations and connections for use of Google Hangout can help ensure you don't miss any of the action and can fully engage in all the activities and experiences available through the FutureCommerce event.  
 
