@@ -6,15 +6,21 @@ Google Hangout and Hangout OnAir are important connection services for participa
 
 ## Install Google Hangout Plugin
 
-Be sure the Hangouts plugin is installed each device you will or may use to participate in this event.  The plugin is easy to install on any desktop, laptop, phone, tablet, etc by following the steps described here: 
+Be sure the Hangouts plugin is installed each device you will or may use to participate in this event.  The plugin is easy to install on any desktop, laptop, phone, tablet, etc.  
 
-https://support.google.com/chat/answer/161993?&ref_topic=24673
+Install the Hangout Plugin Here: https://support.google.com/chat/answer/161993?&ref_topic=24673
 
 ## Verify Hangout Settings
 
 Before the event starts, verify your device settings with Hangout.  Basic connectivity issues with your mic, video camera and even to the Internet can be identified and addressed before the event starts. Confirming or fixing configurations and connections for use of Google Hangout can help ensure you don't miss any of the action and can fully engage in all the activities and experiences available through the FutureCommerce event.  
 
-https://support.google.com/chat/answer/162174?hl=en&ref_topic=24673
+Verify Hangout settings here: https://support.google.com/chat/answer/162174?hl=en&ref_topic=24673
+
+## Hangout Troubleshooter
+
+If you're experiencing difficulty broadcasting video or audio during a call, the Google Hangouts troubleshooter can guide you through several questions to help you identify and resolve problems that you may be encountering.  
+
+Use the Google Hangout Troubleshooter here:  https://support.google.com/chat/troubleshooter/1712843
 
 # Sched.OnlineHackathon.com
 
