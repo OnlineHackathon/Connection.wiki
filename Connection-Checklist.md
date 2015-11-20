@@ -28,3 +28,7 @@ Use the Google Hangout Troubleshooter here:  https://support.google.com/chat/tro
 
 OnlineHackathon.com uses Sched.org for most online events. To participate fully in these events, please take a moment to activate your sched.org event account by clicking the big green button named "Set Your Password and Get Started" in an email sent before the start of your event with the subject "You Are Attending [Your Event Name]".  
 
+In the email, click on a green button that looks generally like this:
+
+![sched_invite_password1](https://cloud.githubusercontent.com/assets/15934012/11287936/6cb44fb8-8eed-11e5-8e4c-198de42be214.png)
+
