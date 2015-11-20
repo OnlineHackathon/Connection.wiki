@@ -11,6 +11,8 @@ In the email, click on a green button that looks generally like this:
 
 ![sched_invite_password1](https://cloud.githubusercontent.com/assets/15934012/11287936/6cb44fb8-8eed-11e5-8e4c-198de42be214.png)
 
+Alternatively, for the http://futurecommerce.civics.com event, you can create an account directly right here: 
+https://onlinehackathon2015.sched.org/signup
 
 # Google Hangouts:
 
